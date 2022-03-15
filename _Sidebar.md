@@ -1,16 +1,1 @@
-## Table of contents
- 1. [Including Uluru in your project](#including-uluru-in-your-project)
-	 - [Node](#node)
-	 - [Browser](#browser) (or requireJS)
-	 - [Custom compilation](#custom-compilation)
- 2. [String encodings](#string-encodings)
- 3. [Hashing](#hashing)
- 4. [Symmetric encryption](#symmetric-encryption)
- 5. [Asymmetric encryption](#asymmetric-encryption)
-	 - [Generating an RSA keypair](#generating-an-rsa-keypair)
-	 - [RSA encryption and decryption](#rsa-encryption-and-decryption)
-	 - [RSA signatures](#rsa-signatures)
- 6. [Key derivation](#key-derivation)
- 7. [Key exchange](#key-exchange)
- 8. [Random generation](#random-generation)
- 9. [Keyed-hash authentication (HMAC)](#keyed-hash-authentication-hmac)
+## See the table of contents ⏫⬆️🔼
