@@ -1,1 +1,26 @@
-Welcome to the ulurujs wiki!
+<img src="https://i.ibb.co/p1K4cDf/final.png" alt="drawing" height="80"/><br>
+Uluru crypto - a self-containted universal cryptographic library designed with simplicity of usage in mind.
+
+# Uluru crypto in javascript
+![GitHub](https://img.shields.io/github/license/Franatrtur/ulurujs?style=for-the-badge)  ![npm version](https://img.shields.io/npm/v/uluru-crypto?label=npm%20version&style=for-the-badge) ![npm bundle size](https://img.shields.io/bundlephobia/min/uluru-crypto?style=for-the-badge)
+
+Uluru JS is written in [typescript](https://www.typescriptlang.org/) and compiled to javascript to be used in both nodeJS and the web, without any dependencies whatsoever. The uluru crypto implementation takes advantage of modern javascript features (e.g. typed arrays) for better performance.
+## Quick start
+Node:
+```bash
+$ npm install uluru-crypto
+```
+```javascript
+import { encrypt, decrypt, hash } from "uluru-crypto"
+let encrypted = encrypt("some sensitive data!", "secret password")
+let decrypted = decrypt(encrypted, "secret password") //"some sensitive data!"
+let checksum = hash("some string to hash") //"00d5c7aff4b3f0c...
+```
+Browser:
+```html
+<script src="https://unpkg.com/uluru-crypto"></script>
+<script>
+	//in browser use the ready Uluru object:
+	const { encrypt, decrypt, hash } = Uluru
+</script>
+```
