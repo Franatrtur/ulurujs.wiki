@@ -8,6 +8,6 @@ class PBKDF {
 ```
 Usage:
 ```javascript
-let kdf = new Uluru.PBKDF(64, 1500)
-let derived_key = kdf.compute("some password", saltbytes)
+let pbkdf = new Uluru.KDF(64, 1500)
+let derived_key = pbkdf.compute("some password", saltbytes) //salt is optional
 ```
