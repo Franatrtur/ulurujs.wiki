@@ -32,7 +32,7 @@ class OAEP {
 	unpad(data: an): Uint8Array
 }
 ```
-### Generating an RSA keypair
+## Generating an RSA keypair
 To grenerate a pair of public and private key use the `Uluru.RSAKeyPair.generate` method. The recommended bitlength is 2048-4096, default is 3072 bits. The process of generating a keypair might take over a second depending on the size.  
 Uluru also provides a simplified function that returns the stringified keypair of a safe bitlength.
 ```javascript
@@ -44,7 +44,7 @@ let [publickeystr, privatekeystr] = keypairstring.split("!")
 // using the basic class interface
 let keypair = Uluru.RSAKeyPair.generate(2560) //the bitlength can be specified
 ```
-### RSA encryption and decryption
+## RSA encryption and decryption
 RSA encryption is generally slow and not suitable for encrypting large messages, Thererefore, it is usually only used for agreeing on a key for faster [symmetric encryption](#symmetric-encryption).
 Uluru also provides simplified functions for safe RSA encryption and decryption. Just pass in the plaintext/ciphertext and the string of the public/private key to encrypt/decrypt.
 ```javascript
@@ -57,7 +57,7 @@ let plaintext = Uluru.rsaDecrypt(ciphertext, privatekeystr)
 let ciphertextdata = keypair.public.encrypt(some_data)
 let plaintextdata = keypair.private.decrypt(ciphertextdata)
 ```
-### RSA signatures
+## RSA signatures
 Hashes of a message created with a private key can only be decrypted using the corresponding public key. This enables not only integrity verification, but identity verification as well.  
 Uluru also provides safe functions for digital signatures if you aren't comfortable with working with raw data and binary operations.
 ```javascript
