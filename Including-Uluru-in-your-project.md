@@ -12,7 +12,7 @@ import { Keccak800, ChaCha20 } from "uluru-crypto"
 ```
 Type declarations are present as well, for all compiled files.
 ## Browser
-Uluru can also be used in any modern browser supporting ES6.
+Uluru can also be used in any modern browser. The package for browsers is compilled to UMD file using rollup.
 ```html
 <!--The default is the minified browser file for convenience-->
 <script src="https://unpkg.com/uluru-crypto"></script>
