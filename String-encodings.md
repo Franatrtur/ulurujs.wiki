@@ -1,4 +1,4 @@
-Uluru crypto implements the following encodings, working in all environments:
+Uluru crypto implements the following text encodings, working in all environments:
  - [ASCII](https://en.wikipedia.org/wiki/ASCII) or rather [Latin1](https://cs.wikipedia.org/wiki/ISO_8859-1)
  - [UTF-8](https://en.wikipedia.org/wiki/UTF-8)
  - [Hex](https://en.wikipedia.org/wiki/Hexadecimal) (hexadecimal digit encoding - base16)
