@@ -24,19 +24,20 @@ class ChaCha20 {
 	)
 	reset(): void //reverts all update() and finalize() calls
 	counter: number //getter and setter for the counter
-	getmac(): Uint8Array | false //returns the mac if this.domac == true
+	getMac(): Uint8Array | false //returns the mac if this.domac == true
 	verify(mac: ArrayBufferView): boolean //compares two MACs, returns true if equal
 	update(data: string | ArrayBufferView): this //process data (string -> utf8)
-	finalize(): {data: Uint8Array, mac: Uint8Array | false} //complete the process
+	finalize(): Uint8Array //complete the process
 }
 ```
 ```javascript
 let encryptor = new Uluru.ChaCha20(key, !!domac, nonce) //init, leave counter = 0
-encryptor.update(some_data).update(more_data) //... same as updating the data joined
-let {data, mac} = encryptor.finalize() //returns an object
+encryptor.update(some_data).update(more_data) //... same as updating the data joined together
+let encrypted = encryptor.finalize() //returns an encrypted data
+let mac = encryptor.getMac() //add mac for message integrity verification
 
 //if we init with the same parameters, the object can work as a encryptor and a decryptor
 let decryptor = new Uluru.ChaCha20(key, !!domac, nonce) //or encryptor.reset()
-let decrypted = decryptor.update(data).finalize().data //decrypt
+let decrypted = decryptor.update(encrypted ).finalize() //decrypt
 var ok = decryptor.verify(mac) //verify the integrity of the message
 ```
